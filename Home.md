@@ -1,5 +1,9 @@
 Welcome to the knesset-data-web-ui wiki!
 
+Backend is available at [https://oknesset-backend.herokuapp.com](https://oknesset-backend.herokuapp.com)
+Try API:
+[https://oknesset-backend.herokuapp.com/api/committees-by-knesset/](https://oknesset-backend.herokuapp.com/api/committees-by-knesset/)
+
 This wiki is used to track practices for knesset-ui project.
 * [Latest documentation slides](https://drive.google.com/open?id=1Q3_Q82aUYv-BGPQ8xHaWR_wlfnamvUY4)
 * [Early API notes](https://docs.google.com/document/d/1EwEpVEtu8az9nHThYBPXVfFZUw71HkvDdBHwFDg5r8U)
